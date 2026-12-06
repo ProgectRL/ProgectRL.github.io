@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osservatorio AI · Lodovico</title>
+<meta name="description" content="Le notizie sull&#x27;intelligenza artificiale da oltre 40 fonti, aggiornate ogni ora e tradotte in italiano.">
+<link rel="canonical" href="https://progectrl.github.io/progetti/osservatorio-ai/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Lodovico · Progetti">
+<meta property="og:title" content="Osservatorio AI · Lodovico">
+<meta property="og:description" content="Le notizie sull&#x27;intelligenza artificiale da oltre 40 fonti, aggiornate ogni ora e tradotte in italiano.">
+<meta property="og:url" content="https://progectrl.github.io/progetti/osservatorio-ai/">
+<meta property="og:image" content="https://progectrl.github.io/og/osservatorio-ai.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Osservatorio AI · Lodovico">
+<meta name="twitter:description" content="Le notizie sull&#x27;intelligenza artificiale da oltre 40 fonti, aggiornate ogni ora e tradotte in italiano.">
+<meta name="twitter:image" content="https://progectrl.github.io/og/osservatorio-ai.png">
+<link rel="icon" href="../../assets/icona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/stile.css">
+</head>
+<body>
+<main class="progetto" style="--accento:#5b5bd6">
+  <p class="briciole"><a href="../../">← Tutti i progetti</a></p>
+  <p class="categoria">Informazione e dati</p>
+  <h1>Osservatorio AI</h1>
+  <p class="sottotitolo">Le notizie sull&#x27;intelligenza artificiale da oltre 40 fonti, aggiornate ogni ora e tradotte in italiano.</p>
+  <nav class="azioni"><a class="bottone" href="https://progectrl.github.io/Osservatorio-AI/">Apri Osservatorio AI ↗</a><a class="bottone secondario" href="https://github.com/ProgectRL/Osservatorio-AI">Codice su GitHub</a></nav>
+  <img class="copertina" src="../../og/osservatorio-ai.png" alt="Anteprima di Osservatorio AI" width="1200" height="630">
+  <section><p>Una rassegna in italiano sull&#x27;intelligenza artificiale, con un occhio di riguardo per Anthropic, OpenAI, Gemini (Google), Copilot (Microsoft e GitHub) e Nvidia.</p><p>Ogni ora uno script Python, lanciato da GitHub Actions, scarica i feed RSS di blog ufficiali, testate italiane e internazionali e analisti, tiene dai siti generalisti solo gli articoli sull&#x27;AI, traduce in italiano titoli e anteprime e salva tutto in un file JSON. Il sito legge quel file: si apre subito, funziona anche offline e non contatta servizi esterni.</p></section>
+  <section><h2>Cosa fa</h2><ul class="punti"><li>Aggiornamento automatico ogni ora con GitHub Actions</li><li>Annunci ufficiali, notizie e analisi da oltre 40 fonti</li><li>Titoli e anteprime tradotti in italiano</li><li>Filtri per tema: aziende, chip e data center, regole, sicurezza, lavoro</li><li>Installabile come app su telefono e computer, funziona offline</li></ul></section>
+  <section><h2>Tecnologie</h2><ul class="tecnologie"><li>Python</li><li>GitHub Actions</li><li>RSS</li><li>JavaScript</li><li>PWA</li></ul></section>
+  <section class="post">
+    <h2>Testo per i social</h2>
+    <p class="nota">Pronto da incollare su LinkedIn o nella descrizione di un video.</p>
+    <textarea id="post" rows="12" readonly>Ho costruito l&#x27;Osservatorio AI: una rassegna in italiano delle notizie sull&#x27;intelligenza artificiale.
+
+Ogni ora uno script Python raccoglie gli articoli da oltre 40 fonti (blog ufficiali di Anthropic, OpenAI, Google, Microsoft, Nvidia, testate italiane e internazionali, analisti), li traduce in italiano e li pubblica su un sito che si installa come app e funziona anche offline.
+
+Tutto gira gratis su GitHub Actions e GitHub Pages, senza server.
+
+👉 https://progectrl.github.io/progetti/osservatorio-ai/
+
+#IntelligenzaArtificiale #Python #OpenData #GitHub</textarea>
+    <button class="bottone" type="button" onclick="navigator.clipboard.writeText(document.getElementById('post').value).then(()=>{this.textContent='Copiato ✓'})">Copia il testo</button>
+  </section>
+</main>
+<footer class="piede">
+  <a href="../../">Tutti i progetti</a> · <a href="https://github.com/ProgectRL">GitHub</a>
+</footer>
+</body>
+</html>

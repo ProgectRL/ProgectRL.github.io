@@ -1,0 +1,112 @@
+{
+  "sito": {
+    "url": "https://progectrl.github.io",
+    "autore": "Lodovico",
+    "github": "ProgectRL",
+    "titolo": "Lodovico · Progetti",
+    "sottotitolo": "Strumenti web e Python per dati, informazione e organizzazione del lavoro.",
+    "presentazione": "Costruisco applicazioni web leggere, che si aprono da un link e si installano sul telefono: rassegne di notizie aggiornate da sole, strumenti per gestire i turni in reparto, visualizzazioni interattive. Python per raccogliere e trattare i dati, HTML e JavaScript per mostrarli.",
+    "social": {
+      "LinkedIn": "",
+      "YouTube": "",
+      "Articoli": ""
+    }
+  },
+  "progetti": [
+    {
+      "slug": "osservatorio-ai",
+      "nome": "Osservatorio AI",
+      "categoria": "Informazione e dati",
+      "colore": "#5b5bd6",
+      "frase": "Le notizie sull'intelligenza artificiale da oltre 40 fonti, aggiornate ogni ora e tradotte in italiano.",
+      "descrizione": [
+        "Una rassegna in italiano sull'intelligenza artificiale, con un occhio di riguardo per Anthropic, OpenAI, Gemini (Google), Copilot (Microsoft e GitHub) e Nvidia.",
+        "Ogni ora uno script Python, lanciato da GitHub Actions, scarica i feed RSS di blog ufficiali, testate italiane e internazionali e analisti, tiene dai siti generalisti solo gli articoli sull'AI, traduce in italiano titoli e anteprime e salva tutto in un file JSON. Il sito legge quel file: si apre subito, funziona anche offline e non contatta servizi esterni."
+      ],
+      "punti": [
+        "Aggiornamento automatico ogni ora con GitHub Actions",
+        "Annunci ufficiali, notizie e analisi da oltre 40 fonti",
+        "Titoli e anteprime tradotti in italiano",
+        "Filtri per tema: aziende, chip e data center, regole, sicurezza, lavoro",
+        "Installabile come app su telefono e computer, funziona offline"
+      ],
+      "tecnologie": ["Python", "GitHub Actions", "RSS", "JavaScript", "PWA"],
+      "demo": "https://progectrl.github.io/Osservatorio-AI/",
+      "repo": "https://github.com/ProgectRL/Osservatorio-AI",
+      "post": "Ho costruito l'Osservatorio AI: una rassegna in italiano delle notizie sull'intelligenza artificiale.\n\nOgni ora uno script Python raccoglie gli articoli da oltre 40 fonti (blog ufficiali di Anthropic, OpenAI, Google, Microsoft, Nvidia, testate italiane e internazionali, analisti), li traduce in italiano e li pubblica su un sito che si installa come app e funziona anche offline.\n\nTutto gira gratis su GitHub Actions e GitHub Pages, senza server.\n\n👉 https://progectrl.github.io/progetti/osservatorio-ai/\n\n#IntelligenzaArtificiale #Python #OpenData #GitHub"
+    },
+    {
+      "slug": "osservatorio-geopolitico",
+      "nome": "Osservatorio Geopolitico",
+      "categoria": "Informazione e dati",
+      "colore": "#b4483a",
+      "frase": "Analisi geopolitiche e notizie internazionali da 45 fonti, aggiornate ogni ora e tradotte in italiano.",
+      "descrizione": [
+        "Una rassegna in italiano di analisi geopolitiche e notizie internazionali, che mette insieme testate, centri studi e think tank italiani e stranieri.",
+        "Funziona come l'Osservatorio AI, di cui è il gemello: uno script Python raccoglie ogni ora i feed RSS elencati in un file di configurazione, traduce titoli e anteprime delle fonti straniere e pubblica il risultato. Le fonti e i temi (Russia e Ucraina, Medio Oriente e altri) si cambiano modificando un solo file, direttamente da GitHub."
+      ],
+      "punti": [
+        "45 fonti tra testate, centri studi e think tank",
+        "Aggiornamento automatico ogni ora",
+        "Traduzione automatica di titoli e anteprime",
+        "Temi configurabili con parole chiave",
+        "Installabile come app, funziona offline"
+      ],
+      "tecnologie": ["Python", "GitHub Actions", "RSS", "JavaScript", "PWA"],
+      "demo": "https://progectrl.github.io/Osservatorio-internazionale/",
+      "repo": "https://github.com/ProgectRL/Osservatorio-internazionale",
+      "post": "Seguire la geopolitica in italiano senza saltare tra decine di siti: per questo ho creato l'Osservatorio Geopolitico.\n\nRaccoglie ogni ora analisi e notizie da 45 fonti (testate, centri studi, think tank italiani e internazionali), traduce in italiano titoli e anteprime e le organizza per tema. Si installa sul telefono come un'app.\n\nDietro c'è uno script Python che gira da solo su GitHub Actions.\n\n👉 https://progectrl.github.io/progetti/osservatorio-geopolitico/\n\n#Geopolitica #Python #Informazione"
+    },
+    {
+      "slug": "globo-terrestre",
+      "nome": "Globo terrestre",
+      "categoria": "Visualizzazione",
+      "colore": "#1f6f8b",
+      "immagine": "globo",
+      "frase": "Un globo 3D interattivo con carta fisica e politica, giorno e notte in tempo reale e la Luna con le sue fasi.",
+      "descrizione": [
+        "Un globo terrestre 3D che si apre nel browser, in una sola pagina statica: carta fisica e carta politica sovrapponibili, confini, fiumi e laghi sempre nitidi, nomi di città, mari, regioni e vette che compaiono man mano che ci si avvicina.",
+        "Il globo è illuminato dal Sole nella sua posizione reale, calcolata dall'orologio del dispositivo, e mostra l'asse terrestre inclinato di 23,4° e il piano dell'eclittica. La Luna gira intorno alla Terra nella sua posizione vera, con le fasi che nascono dall'illuminazione e non sono disegnate a parte. I calcoli astronomici seguono l'Astronomical Almanac e gli algoritmi di Jean Meeus."
+      ],
+      "punti": [
+        "Carta fisica fino a 8192×4096 pixel, rilievo 3D",
+        "Dati Natural Earth 1:10 milioni con nomi in italiano",
+        "Giorno, notte e stagioni in tempo reale, equinozi e solstizi",
+        "La Luna con orbita, nodi e fasi, vista dal punto scelto",
+        "Nessun server: librerie incluse, funziona da GitHub Pages"
+      ],
+      "tecnologie": ["JavaScript", "three.js", "globe.gl", "d3-geo", "Python", "Natural Earth"],
+      "demo": "https://progectrl.github.io/globo-terrestre/",
+      "repo": "https://github.com/ProgectRL/globo-terrestre",
+      "post": "Un globo terrestre 3D che sta in una pagina web 🌍\n\nCarta fisica e politica sovrapponibili, giorno e notte calcolati in tempo reale dalla posizione del Sole, l'inclinazione dell'asse terrestre e la Luna con le sue fasi vere, secondo gli algoritmi astronomici di Jean Meeus.\n\nNessun server e nessuna app da installare: si apre dal link, anche sul telefono.\n\n👉 https://progectrl.github.io/progetti/globo-terrestre/\n\n#Geografia #Astronomia #JavaScript #DataVisualization"
+    },
+    {
+      "slug": "cambi-turno",
+      "nome": "Cambi Turno",
+      "categoria": "Organizzazione del lavoro",
+      "colore": "#1a7f5a",
+      "frase": "Un'app per chiedere, accettare e approvare i cambi turno in reparto, al posto di fogli e messaggi sparsi.",
+      "descrizione": [
+        "Chi lavora su turni sa quanto è complicato scambiarsi un turno: il collega va trovato, il coordinatore deve approvare, e alla fine nessuno sa più cosa è stato deciso. Cambi Turno porta tutto in un'unica app web.",
+        "L'operatore entra con il suo codice e un PIN, sceglie il collega, la data, il turno che cede e quello che prende. Il collega accetta, il coordinatore approva o rifiuta, anche dal link nell'email di notifica. Il coordinatore ha un pannello con le richieste da approvare, lo storico, l'esportazione in CSV e le statistiche del reparto. Ne esistono due edizioni: una per gli infermieri e una per gli ausiliari e gli OSS, con le rispettive sigle di turno."
+      ],
+      "punti": [
+        "Accesso con codice personale e PIN",
+        "Flusso in due passi: consenso del collega, approvazione del coordinatore",
+        "Notifiche via email con approvazione da link",
+        "Storico personale, esportazione CSV e statistiche di reparto",
+        "Installabile sulla schermata Home del telefono"
+      ],
+      "tecnologie": ["JavaScript", "Google Apps Script", "PWA", "Gestione del personale"],
+      "demo": "https://progectrl.github.io/cambi-turno/",
+      "demo_extra": [
+        ["Edizione Aus/OSS", "https://progectrl.github.io/CambiTurnoAusOss/"]
+      ],
+      "repo": "https://github.com/ProgectRL/cambi-turno",
+      "repo_extra": [
+        ["Codice edizione Aus/OSS", "https://github.com/ProgectRL/CambiTurnoAusOss"]
+      ],
+      "post": "In reparto i cambi turno passavano per fogli, telefonate e chat. Ho provato a semplificarli con un'app.\n\nCon Cambi Turno l'operatore chiede lo scambio dal telefono, il collega accetta e il coordinatore approva con un clic, anche dall'email di notifica. Tutto resta tracciato: storico, esportazione CSV e statistiche sui turni più scambiati.\n\nNe ho fatte due edizioni, per infermieri e per ausiliari/OSS.\n\n👉 https://progectrl.github.io/progetti/cambi-turno/\n\n#Sanità #GestioneDelPersonale #Turni #Digitalizzazione"
+    }
+  ]
+}

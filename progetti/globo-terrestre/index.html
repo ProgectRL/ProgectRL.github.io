@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globo terrestre · Lodovico</title>
+<meta name="description" content="Un globo 3D interattivo con carta fisica e politica, giorno e notte in tempo reale e la Luna con le sue fasi.">
+<link rel="canonical" href="https://progectrl.github.io/progetti/globo-terrestre/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Lodovico · Progetti">
+<meta property="og:title" content="Globo terrestre · Lodovico">
+<meta property="og:description" content="Un globo 3D interattivo con carta fisica e politica, giorno e notte in tempo reale e la Luna con le sue fasi.">
+<meta property="og:url" content="https://progectrl.github.io/progetti/globo-terrestre/">
+<meta property="og:image" content="https://progectrl.github.io/og/globo-terrestre.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Globo terrestre · Lodovico">
+<meta name="twitter:description" content="Un globo 3D interattivo con carta fisica e politica, giorno e notte in tempo reale e la Luna con le sue fasi.">
+<meta name="twitter:image" content="https://progectrl.github.io/og/globo-terrestre.png">
+<link rel="icon" href="../../assets/icona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/stile.css">
+</head>
+<body>
+<main class="progetto" style="--accento:#1f6f8b">
+  <p class="briciole"><a href="../../">← Tutti i progetti</a></p>
+  <p class="categoria">Visualizzazione</p>
+  <h1>Globo terrestre</h1>
+  <p class="sottotitolo">Un globo 3D interattivo con carta fisica e politica, giorno e notte in tempo reale e la Luna con le sue fasi.</p>
+  <nav class="azioni"><a class="bottone" href="https://progectrl.github.io/globo-terrestre/">Apri Globo terrestre ↗</a><a class="bottone secondario" href="https://github.com/ProgectRL/globo-terrestre">Codice su GitHub</a></nav>
+  <img class="copertina" src="../../og/globo-terrestre.png" alt="Anteprima di Globo terrestre" width="1200" height="630">
+  <section><p>Un globo terrestre 3D che si apre nel browser, in una sola pagina statica: carta fisica e carta politica sovrapponibili, confini, fiumi e laghi sempre nitidi, nomi di città, mari, regioni e vette che compaiono man mano che ci si avvicina.</p><p>Il globo è illuminato dal Sole nella sua posizione reale, calcolata dall&#x27;orologio del dispositivo, e mostra l&#x27;asse terrestre inclinato di 23,4° e il piano dell&#x27;eclittica. La Luna gira intorno alla Terra nella sua posizione vera, con le fasi che nascono dall&#x27;illuminazione e non sono disegnate a parte. I calcoli astronomici seguono l&#x27;Astronomical Almanac e gli algoritmi di Jean Meeus.</p></section>
+  <section><h2>Cosa fa</h2><ul class="punti"><li>Carta fisica fino a 8192×4096 pixel, rilievo 3D</li><li>Dati Natural Earth 1:10 milioni con nomi in italiano</li><li>Giorno, notte e stagioni in tempo reale, equinozi e solstizi</li><li>La Luna con orbita, nodi e fasi, vista dal punto scelto</li><li>Nessun server: librerie incluse, funziona da GitHub Pages</li></ul></section>
+  <section><h2>Tecnologie</h2><ul class="tecnologie"><li>JavaScript</li><li>three.js</li><li>globe.gl</li><li>d3-geo</li><li>Python</li><li>Natural Earth</li></ul></section>
+  <section class="post">
+    <h2>Testo per i social</h2>
+    <p class="nota">Pronto da incollare su LinkedIn o nella descrizione di un video.</p>
+    <textarea id="post" rows="12" readonly>Un globo terrestre 3D che sta in una pagina web 🌍
+
+Carta fisica e politica sovrapponibili, giorno e notte calcolati in tempo reale dalla posizione del Sole, l&#x27;inclinazione dell&#x27;asse terrestre e la Luna con le sue fasi vere, secondo gli algoritmi astronomici di Jean Meeus.
+
+Nessun server e nessuna app da installare: si apre dal link, anche sul telefono.
+
+👉 https://progectrl.github.io/progetti/globo-terrestre/
+
+#Geografia #Astronomia #JavaScript #DataVisualization</textarea>
+    <button class="bottone" type="button" onclick="navigator.clipboard.writeText(document.getElementById('post').value).then(()=>{this.textContent='Copiato ✓'})">Copia il testo</button>
+  </section>
+</main>
+<footer class="piede">
+  <a href="../../">Tutti i progetti</a> · <a href="https://github.com/ProgectRL">GitHub</a>
+</footer>
+</body>
+</html>
