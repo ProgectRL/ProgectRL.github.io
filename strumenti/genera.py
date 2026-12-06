@@ -153,9 +153,21 @@ def immagini():
                 riga = parola
         return righe + [riga]
 
-    def scheda(nome_file, occhiello, titolo, frase, colore, sfondo=None):
+    def scheda(nome_file, occhiello, titolo, frase, colore, sfondo=None, lato=None):
         W, H = 1200, 630
         img = Image.new("RGB", (W, H), "#101418")
+        larg_testo = 760
+        if lato is not None:
+            rgb = tuple(int(colore[i:i + 2], 16) for i in (1, 3, 5))
+            d0 = ImageDraw.Draw(img)
+            for i in range(H):
+                t = i / H
+                d0.line([(0, i), (W, i)], fill=tuple(int(16 + (v - 16) * (0.55 - 0.35 * t)) for v in rgb))
+            l = lato.copy()
+            l = l.resize((H, int(l.height * H / l.width))) if l.width / l.height < 1 else l.resize((int(l.width * H / l.height), H))
+            x0 = (l.width - 560) // 2
+            img.paste(l.crop((x0, 0, x0 + 560, H)), (W - 560, 0))
+            larg_testo = 520
         if sfondo is not None:
             s = sfondo.copy()
             s.thumbnail((W * 2, H * 2))
@@ -170,7 +182,7 @@ def immagini():
                 dv.line([(i, 0), (i, H)], fill=(10, 14, 20, a))
             img = Image.alpha_composite(img.convert("RGBA"), velo).convert("RGB")
         d = ImageDraw.Draw(img)
-        if sfondo is None:
+        if sfondo is None and lato is None:
             rgb = tuple(int(colore[i:i + 2], 16) for i in (1, 3, 5))
             for i in range(H):
                 t = i / H
@@ -178,16 +190,16 @@ def immagini():
                 d.line([(0, i), (W, i)], fill=c)
             d.ellipse([W - 420, -180, W + 220, 460], fill=tuple(min(255, v + 25) for v in rgb))
             d.ellipse([W - 260, 330, W + 120, 710], fill=tuple(int(v * 0.8) for v in rgb))
-        d.rectangle([80, 110, 150, 118], fill=colore if sfondo is None else "#f2c14e")
+        d.rectangle([80, 110, 150, 118], fill="#f2c14e" if (sfondo is not None or lato is not None) else colore)
         d.text((80, 140), occhiello.upper(), font=font("Inter-SemiBold.otf", 28), fill="#e8ecf0")
-        ft = font("InterDisplay-Bold.otf", 84)
+        ft = font("InterDisplay-Bold.otf", 64 if lato is not None else 84)
         y = 190
-        for riga in a_capo(d, titolo, ft, 1000 if sfondo is not None else 820):
+        for riga in a_capo(d, titolo, ft, 1000 if sfondo is not None else (540 if lato is not None else 820)):
             d.text((80, y), riga, font=ft, fill="white")
-            y += 96
+            y += 76 if lato is not None else 96
         ff = font("Inter-Regular.otf", 34)
         y += 18
-        for riga in a_capo(d, frase, ff, 760)[:4]:
+        for riga in a_capo(d, frase, ff, larg_testo)[:4]:
             d.text((80, y), riga, font=ff, fill="#dfe6ec")
             y += 46
         d.text((80, H - 70), SITO["url"].replace("https://", ""), font=font("Inter-Medium.otf", 26), fill="#c9d2da")
@@ -199,7 +211,12 @@ def immagini():
             f = RADICE / "strumenti" / "sfondo-globo.jpg"
             if f.exists():
                 sfondo = Image.open(f).convert("RGB")
-        scheda(f"{p['slug']}.png", p["categoria"], p["nome"], p["frase"], p["colore"], sfondo)
+        lato = None
+        if p.get("immagine_lato"):
+            f = RADICE / "strumenti" / p["immagine_lato"]
+            if f.exists():
+                lato = Image.open(f).convert("RGB")
+        scheda(f"{p['slug']}.png", p["categoria"], p["nome"], p["frase"], p["colore"], sfondo, lato)
     scheda("sito.png", "Portfolio", f"I progetti di {SITO['autore']}", SITO["sottotitolo"], "#3a5a7a")
 
 

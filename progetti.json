@@ -4,8 +4,8 @@
     "autore": "Lodovico",
     "github": "ProgectRL",
     "titolo": "Lodovico · Progetti",
-    "sottotitolo": "Strumenti web e Python per dati, informazione e visualizzazione.",
-    "presentazione": "Costruisco applicazioni web leggere, che si aprono da un link e si installano sul telefono: rassegne di notizie aggiornate da sole e visualizzazioni interattive. Python per raccogliere e trattare i dati, HTML e JavaScript per mostrarli.",
+    "sottotitolo": "Strumenti web e Python per dati, informazione, visualizzazione e didattica.",
+    "presentazione": "Costruisco applicazioni web leggere, che si aprono da un link e si installano sul telefono: rassegne di notizie aggiornate da sole, visualizzazioni interattive e app per imparare la geometria. Python per raccogliere e trattare i dati, HTML e JavaScript per mostrarli.",
     "social": {
       "LinkedIn": "",
       "YouTube": "",
@@ -13,6 +13,34 @@
     }
   },
   "progetti": [
+    {
+      "slug": "riga-e-compasso",
+      "nome": "Riga e compasso",
+      "categoria": "Didattica",
+      "colore": "#2c4a7a",
+      "immagine_lato": "sfondo-riga.png",
+      "frase": "Le costruzioni geometriche classiche con riga e compasso, animate passo passo e spiegate.",
+      "descrizione": [
+        "Un'app web che mostra come si costruiscono con riga non graduata e compasso le figure della geometria classica: dall'asse di un segmento alla bisettrice di un angolo, fino ai poligoni regolari inscritti in una circonferenza.",
+        "Ogni costruzione è divisa in passi. Per ciascuno l'app disegna con un'animazione il compasso che traccia gli archi e la riga che unisce i punti, spiega cosa sta succedendo e, alla fine, risponde alla domanda «Perché funziona?». Si va avanti e indietro con le frecce o si guarda tutta la costruzione in automatico, alla velocità che si preferisce."
+      ],
+      "punti": [
+        "13 costruzioni: 7 di base e 6 poligoni regolari, dal triangolo al dodecagono",
+        "Animazione di compasso e riga, passo dopo passo",
+        "Spiegazione di ogni passo e sezione «Perché funziona?»",
+        "Comandi da tastiera, riproduzione automatica e velocità regolabile",
+        "Installabile come app e utilizzabile offline"
+      ],
+      "tecnologie": [
+        "JavaScript",
+        "Canvas",
+        "Geometria",
+        "PWA"
+      ],
+      "demo": "https://progectrl.github.io/forme_geometriche/",
+      "repo": "https://github.com/ProgectRL/forme_geometriche",
+      "post": "Come si costruisce un pentagono regolare con solo riga e compasso? 📐\n\nHo realizzato Riga e compasso, un'app web che anima passo dopo passo le costruzioni della geometria classica: asse di un segmento, perpendicolari, parallele, bisettrice e i poligoni regolari, dal triangolo equilatero al dodecagono.\n\nOgni passo è spiegato e alla fine c'è il «perché funziona». Utile a scuola, per ripassare o semplicemente per curiosità.\n\n👉 https://progectrl.github.io/progetti/riga-e-compasso/\n\n#Geometria #Matematica #Didattica #JavaScript"
+    },
     {
       "slug": "osservatorio-ai",
       "nome": "Osservatorio AI",
