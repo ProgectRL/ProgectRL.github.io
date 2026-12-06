@@ -14,6 +14,34 @@
   },
   "progetti": [
     {
+      "slug": "elementi-in-movimento",
+      "nome": "Elementi in movimento",
+      "categoria": "Didattica",
+      "colore": "#b5562b",
+      "immagine_lato": "sfondo-elementi.png",
+      "frase": "Le scoperte di Euclide e Archimede spiegate con animazioni semplici, da guidare passo passo.",
+      "descrizione": [
+        "Un'app web che racconta otto risultati di Euclide e Archimede, uno per pagina: il contesto storico, l'idea in una frase, un'animazione da guidare con le proprie mani e un approfondimento con le formule e la fonte originale.",
+        "Per Euclide: i postulati e il triangolo equilatero, il teorema di Pitagora con la dimostrazione degli Elementi, l'algoritmo per il massimo comune divisore e l'infinità dei numeri primi. Per Archimede: la legge della leva, il principio di Archimede, pi greco stretto tra due poligoni fino a 96 lati e la quadratura della parabola con il metodo di esaustione."
+      ],
+      "punti": [
+        "8 moduli animati: 4 su Euclide e 4 su Archimede",
+        "Punti da trascinare, cursori e animazioni passo dopo passo",
+        "Ogni modulo cita l'opera e la proposizione originale",
+        "Linea del tempo e pagina con fonti e crediti",
+        "Installabile come app e utilizzabile offline"
+      ],
+      "tecnologie": [
+        "JavaScript",
+        "SVG",
+        "Geometria",
+        "PWA"
+      ],
+      "demo": "https://progectrl.github.io/elementi-in-movimento/",
+      "repo": "https://github.com/ProgectRL/elementi-in-movimento",
+      "post": "Come faceva Archimede a calcolare pi greco senza calcolatrice? E perché i numeri primi non finiscono mai? 🏛️\n\nHo realizzato Elementi in movimento, un'app web che spiega con animazioni semplici otto scoperte di Euclide e Archimede: il teorema di Pitagora come lo dimostra Euclide, l'algoritmo del massimo comune divisore, la leva, il galleggiamento, pi greco con i poligoni e la quadratura della parabola.\n\nSi guida tutto con le proprie mani, passo dopo passo, e si installa sul telefono. Pensata per la scuola, ma anche per chi è semplicemente curioso.\n\n👉 https://progectrl.github.io/progetti/elementi-in-movimento/\n\n#Matematica #StoriaDellaScienza #Didattica #JavaScript"
+    },
+    {
       "slug": "riga-e-compasso",
       "nome": "Riga e compasso",
       "categoria": "Didattica",
