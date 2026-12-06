@@ -14,6 +14,34 @@
   },
   "progetti": [
     {
+      "slug": "operazioni-in-colonna",
+      "nome": "Operazioni in colonna",
+      "categoria": "Didattica",
+      "colore": "#1f4e79",
+      "immagine_lato": "sfondo-operazioni.png",
+      "frase": "Addizione, sottrazione, moltiplicazione e divisione in colonna, con carta e penna, spiegate un passo alla volta.",
+      "descrizione": [
+        "Un'app web che mostra come si fanno a mano le quattro operazioni, con i metodi della scuola italiana: addizione con i riporti, sottrazione con il prestito, moltiplicazione con i prodotti parziali e divisione con il divisore a destra e il quoziente sotto.",
+        "Si scrivono i propri numeri (o si chiede un esempio a caso) e l'app riempie un foglio a quadretti cifra per cifra, spiegando ogni passo: perché si riporta, come si chiede un prestito saltando gli zeri, come si stima e si verifica ogni cifra del quoziente. Alla fine c'è la prova dell'operazione. Per la divisione c'è anche la versione lunga, che scrive le sottrazioni, per chi comincia."
+      ],
+      "punti": [
+        "Le quattro operazioni con i metodi della scuola italiana",
+        "Foglio a quadretti con riporti, prestiti e cifre abbassate",
+        "Spiegazione di ogni passo e prova finale",
+        "Numeri scelti da te o esempi a caso, con link condivisibile",
+        "Installabile come app e utilizzabile offline"
+      ],
+      "tecnologie": [
+        "JavaScript",
+        "HTML e CSS",
+        "Didattica",
+        "PWA"
+      ],
+      "demo": "https://progectrl.github.io/operazioni-in-colonna/",
+      "repo": "https://github.com/ProgectRL/operazioni-in-colonna",
+      "post": "Ti ricordi come si fa una divisione in colonna? ✏️\n\nHo realizzato Operazioni in colonna, un'app web che mostra passo dopo passo come si fanno a mano addizione, sottrazione, moltiplicazione e divisione, con i metodi della scuola italiana: riporti, prestiti, prodotti parziali e divisione con il quoziente sotto il divisore.\n\nScrivi i tuoi numeri e l'app riempie il foglio a quadretti spiegando ogni passaggio, fino alla prova finale. Utile per i bambini, per i genitori che aiutano con i compiti e per chi vuole ripassare.\n\n👉 https://progectrl.github.io/progetti/operazioni-in-colonna/\n\n#Matematica #Didattica #Scuola #JavaScript"
+    },
+    {
       "slug": "elementi-in-movimento",
       "nome": "Elementi in movimento",
       "categoria": "Didattica",
